@@ -13,7 +13,7 @@ description: |-
   **About Amazon Lambda Web**
 
 
-  {ADD YOUR DESCRIPTION HERE}
+  With AWS Lambda Web Functions, you can run web applications and API backends as serverless HTTP applications. Use standard Node.js HTTP servers or Python web applications with familiar frameworks and application structures.
 
 
   **About the AWS Controllers for Kubernetes**
