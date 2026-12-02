@@ -37,4 +37,4 @@ maintainers:
   email: "ack-maintainers@amazon.com"
 links:
 - name: Amazon Lambda Web Developer Resources
-  url: https://aws.amazon.com/Lambda Web/developer-resources/
+  url: https://docs.aws.amazon.com/lambda/latest/dg/web-functions.html
